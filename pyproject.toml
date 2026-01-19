@@ -1,0 +1,16 @@
+[project]
+name = "hands-on-ml"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.10.8",
+    "nltk>=3.9.2",
+    "scikit-learn>=1.8.0",
+    "tensorflow>=2.16.2",
+    "tensorflow-macos>=2.16.2",
+    "tensorflow-metal>=1.2.0",
+    "urlextract>=1.9.0",
+]
